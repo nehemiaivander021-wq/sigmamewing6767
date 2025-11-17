@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda | Bank Sampah </title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #e8f5e9;
+      color: #2e7d32;
+    }
+    header {
+      background-color: #4CAF50;
+      color: white;
+      padding: 30px 20px; /* Tambah padding agar lebih lapang */
+      text-align: center;
+    }
+    header h1 {
+        font-size: 36px;
+        margin-bottom: 5px;
+    }
+    header p {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    
+    /* Tambahan Styling untuk Slogan */
+    .slogan {
+        font-size: 22px;
+        font-weight: 500;
+        margin-bottom: 30px;
+        color: #c8e6c9; /* Warna lebih terang */
+    }
+
+    /* Styling untuk Tombol CTA */
+    .cta-button {
+        display: inline-block;
+        background-color: #FFC107; /* Kuning cerah, kontras dengan hijau */
+        color: #388e3c;
+        padding: 12px 25px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 18px;
+        transition: background-color 0.3s, transform 0.2s;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    }
+    .cta-button:hover {
+        background-color: #FFECB3;
+        transform: translateY(-2px);
+    }
+
+    nav {
+      background-color: #388e3c;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #c8e6c9;
+    }
+    section {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background-color: white;
+      border-left: 6px solid #4CAF50;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #2e7d32;
+    }
+    p, ul {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+    ul {
+      padding-left: 20px;
+      text-align: left;
+    }
+    footer {
+      background-color: #4CAF50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+    /* Tambahan CSS untuk Responsif Gambar */
+    header img {
+      width: 100%;
+      max-width: 800px;
+      height: auto;
+      margin: 20px auto;
+      display: block; /* Pastikan gambar berada di tengah */
+      border-radius: 8px; /* Tambah sedikit estetika */
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* --- MEDIA QUERY UNTUK TAMPILAN MOBILE --- */
+    @media (max-width: 600px) {
+        header {
+            padding: 20px 15px;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        header p {
+            font-size: 14px;
+        }
+        .slogan {
+            font-size: 16px; /* Slogan lebih kecil di mobile */
+            margin-bottom: 20px;
+        }
+        .cta-button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+        h2 {
+            font-size: 20px;
+        }
+        p, ul, nav a {
+            font-size: 14px;
+        }
+        
+        nav a {
+            display: block;
+            margin: 5px 0;
+            padding: 5px 0;
+        }
+        section {
+            padding: 15px;
+        }
+        
+        .card {
+            padding: 15px;
+        }
+    }
+    /* ------------------------------------------- */
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bank Sampah Spengo</h1>
+    <p>Selamat Datang di Website Resmi Bank Sampah SMP 9 Semarang</p>
+    
+    <p class="slogan">♻️ Kelola Sampah, Hasilkan Manfaat, Wujudkan Sekolah Hijau!</p>
+    <a href="edukasi.html" class="cta-button">Mulai Pilah Sampah Sekarang →</a>
+    <p>
+    <img src="Memilah-Sampah.jpg" alt="Ilustrasi siswa sedang memilah sampah" />
+  </p>
+  </header>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="tentang.html">Tentang Kami</a>
+    <a href="edukasi.html">Edukasi</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+  <section>
+    <div class="card">
+      <h2>🌱 Apa Itu Bank Sampah?</h2>
+      <p>
+        Bank Sampah adalah tempat belajar sekaligus bertindak untuk menjaga lingkungan. Di sini, siswa dan warga sekolah diajak memahami bahwa sampah bukan hanya limbah, tapi juga sumber daya yang bisa dimanfaatkan kembali.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>💡 Kenapa Harus Memilah Sampah?</h2>
+      <p>
+        Sampah yang tercampur akan sulit diolah. Dengan memilah antara organik dan anorganik, kita membantu proses daur ulang dan mengurangi pencemaran lingkungan.
+      </p>
+    </div>
+    
+    <div class="card">
+      <h2>🚮 Bagaimana Cara Memilah Sampah?</h2>
+      <p>
+        Memilah sampah itu mudah! Berikut langkah-langkah sederhananya:
+      </p>
+      <ul>
+        <li>**Kenali Jenisnya:** Pisahkan menjadi minimal 3 kategori: **Organik** (sisa makanan, daun), **Anorganik/Daur Ulang** (plastik, kertas, kaleng), dan **B3/Residu** (baterai, pecahan kaca).</li>
+        <li>**Bersihkan Sampah Anorganik:** Pastikan botol plastik atau kemasan yang akan ditabung sudah dicuci dan kering untuk menghindari bau dan kotoran.</li>
+        <li>**Kompresi:** Remukkan atau lipat sampah anorganik (seperti botol, kaleng, kardus) agar tidak memakan banyak tempat.</li>
+        <li>**Gunakan Wadah Terpisah:** Siapkan tiga tempat sampah berbeda di rumah/kelas untuk memudahkan pemilahan setiap hari.</li>
+      </ul>
+    </div>
+    
+    <div class="card">
+      <h2>♻️ Jenis Sampah yang Bisa Ditabung</h2>
+      <ul>
+        <li>Plastik bersih (botol, kemasan)</li>
+        <li>Kertas (koran, majalah, buku)</li>
+        <li>Logam (kaleng, besi ringan)</li>
+        <li>Kardus dan karton</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>📘 Manfaat Edukasi Bank Sampah di Sekolah</h2>
+      <ul>
+        <li>Menumbuhkan kebiasaan hidup bersih</li>
+        <li>Mengajarkan tanggung jawab terhadap lingkungan</li>
+        <li>Memberikan nilai ekonomi dari sampah</li>
+        <li>Mendorong kreativitas melalui daur ulang</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🌿 Kegiatan Edukatif yang Bisa Dilakukan</h2>
+      <ul>
+        <li>Lomba memilah sampah</li>
+        <li>Workshop daur ulang</li>
+        <li>Pembuatan kompos dari sampah organik</li>
+        <li>Pameran karya dari barang bekas</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🎯 Tujuan Program Bank Sampah</h2>
+      <ul>
+        <li>Menciptakan lingkungan sekolah yang bersih dan sehat</li>
+        <li>Meningkatkan kesadaran siswa terhadap pentingnya pengelolaan sampah</li>
+        <li>Mendorong kebiasaan memilah dan mendaur ulang sejak dini</li>
+        <li>Memberikan nilai ekonomi dari sampah yang terkelola</li>
+        <li>Menumbuhkan rasa tanggung jawab terhadap lingkungan</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🤝 Manfaat Bergabung</h2>
+      <ul>
+        <li>Lingkungan sekolah lebih nyaman dan bebas sampah</li>
+        <li>Siswa belajar langsung tentang daur ulang dan pemilahan</li>
+        <li>Sampah menjadi sumber belajar dan kreativitas</li>
+        <li>Menumbuhkan semangat gotong royong dan kepedulian sosial</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>🌍 Ayo Bergabung!</h2>
+      <p>
+        Dengan edukasi yang tepat, kita bisa menciptakan generasi muda yang peduli lingkungan dan siap menjaga bumi untuk masa depan yang lebih hijau. Mari bergabung bersama Bank Sampah SMP 9 Semarang dan wujudkan sekolah hijau yang inspiratif!
+      </p>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2025 Bank Sampah SMP 9 Semarang. Bersama kita jaga bumi.</p>
+  </footer>
+</body>
+</html>
